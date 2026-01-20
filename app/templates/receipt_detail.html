@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Detalle de recibo</h2>
+  <p>Folio: {{ receipt.receipt_number or 'SIN ASIGNAR' }}</p>
+  <p>Nombre: {{ receipt.payer_name }}</p>
+  <p>Total: {{ receipt.total }}</p>
+  {% if receipt.pdf_path %}
+    <a href="/api/receipts/{{ receipt.id }}/pdf">Descargar PDF</a>
+  {% endif %}
+{% endblock %}

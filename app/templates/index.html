@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Recibos recientes</h2>
+  <ul>
+    {% for receipt in receipts %}
+      <li>
+        <a href="/receipts/{{ receipt.id }}">Recibo {{ receipt.receipt_number or 'SIN ASIGNAR' }}</a>
+        - {{ receipt.status.value }}
+      </li>
+    {% else %}
+      <li>No hay recibos</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
