@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+.venv/
+venv/
+
+# Docker
+*.log
+docker-data/
+
+# PostgreSQL / data
+postgres_data/
+data/
+receipts_pdfs/
+evidence_images/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
